@@ -1,1 +1,0 @@
-You can build the project or download the project from the releases tab.

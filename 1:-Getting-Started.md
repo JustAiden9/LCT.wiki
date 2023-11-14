@@ -1,0 +1,1 @@
+To start this process, you can go to JustAiden.tech/LCT. On this page, click download and it’ll bring you over to my GitHub page or you can go over to [Releases](https://github.com/JustAiden9/LCT/releases) and download the file. This will only work on Windows, so if you’re on Mac, [follow the video tutorial I posted a few days ago.](https://www.youtube.com/watch?v=AUErp-Wi7KY)

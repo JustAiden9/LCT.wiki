@@ -1,1 +1,1 @@
-Once the file has been downloaded, go to %appdata%, go to .Minecraft, and then scroll down until you find the resourcepacks folder. Drag and drop the _**unzipped **_ version of the Cosmetics Overlay straight into there. If it’s not unzipped, this method will not work.
+Once the file has been downloaded, go to %appdata%, go to .Minecraft, and then scroll down until you find the resourcepacks folder. Drag and drop the **unzipped ** version of the Cosmetics Overlay straight into there. If it’s not unzipped, this method will not work.
